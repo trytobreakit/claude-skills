@@ -1,0 +1,19 @@
+# Never commit secrets or local config
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.*
+credentials*.json
+.claude/settings.local.json
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Media belongs elsewhere
+*.mp4
+*.mov
+*.wav
+*.mp3
